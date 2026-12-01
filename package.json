@@ -105,7 +105,7 @@
     "tin-derby": "file:games/tin-derby",
     "vitest": "5.1",
     "who-am-i": "file:games/who-am-i",
-    "wrangler": "^4.165.0"
+    "wrangler": "^4.169.0"
   },
   "allowScripts": {
     "esbuild@0.28.2": true,
